@@ -1,11 +1,17 @@
 <h1 align="center">天空之城 · 云海庭园</h1>
 <p align="center">电影里没来得及走的那条路，这次可以自己选了。</p>
 
-<p align="center"><strong>Windows 试玩版正在上传，校验完成后将在本页开放下载。</strong></p>
+<p align="center">
+  <strong><a href="https://github.com/pizza-stone/laputa/releases/download/R55/Laputa-Cloud-Gardens-R55-Win64.zip">↓ 免费下载 Windows 试玩版 · 1.97 GB</a></strong>
+  &nbsp; · &nbsp;
+  <a href="#第一次登岛">启动与操作</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/pizza-stone/laputa/releases/tag/R55">版本说明与校验</a>
+</p>
 
 ![从云海上空斜俯瞰拉普达，红顶塔群和环形台地依偎在树冠下](images/sky-garden.jpg)
 
-<p align="center">飞到树冠上方，找找左下角那架粉色的滑翔翼。那就是你登岛的地方。</p>
+<p align="center">看见左边塔顶那一点粉色了吗？飞近些，就能看清你登岛时的滑翔翼。</p>
 
 <p align="center">
   <a href="images/terraces.jpg"><img src="images/terraces.jpg" width="49%" alt="从红顶塔上方斜俯瞰环形台地，左下方停着滑翔翼"></a>
@@ -44,6 +50,26 @@
 <p align="center">到了大树下，接过园丁递来的花，亲手把它放在碑上。</p>
 
 ![树庭里的园丁与纪念碑](images/tree-court.jpg)
+
+## 第一次登岛
+
+1. 在支持 DirectX 12 的 **64 位 Windows 电脑**上，[下载试玩版 ZIP](https://github.com/pizza-stone/laputa/releases/download/R55/Laputa-Cloud-Gardens-R55-Win64.zip)。下载和解压时建议预留 5 GB 空间。
+2. 将 ZIP **完整解压**，打开解压后的文件夹，双击 **`LaputaModel.exe`**。请保留旁边的 `Engine` 和 `LaputaModel` 文件夹。无需安装虚幻引擎。
+3. 进入庭园后，按住 **F1** 查看操作。迷路或卡住时，按 **Home** 回到安全位置。
+
+> GitHub 的绿色「Code」菜单只提供本页图文。游戏本体请用上方的下载链接。
+
+| 操作 | 键鼠 |
+| --- | --- |
+| 行走与环顾 | WASD 或方向键移动，鼠标转向 |
+| 跳跃 | 空格 |
+| 接花、献花 | 靠近园丁手中的花或横放的石碑，按 E |
+| 起飞、着陆 | F |
+| 飞行时升降 | 空格上升，Ctrl 下降 |
+| 回到安全位置、重新登岛 | Home、F5 |
+| 退出 | Alt + F4 |
+
+如果启动时提示缺少 `VCRUNTIME` 或 `MSVCP`，请运行随包附带的微软运行库安装程序 `Engine\Extras\Redist\en-us\vc_redist.x64.exe`，再启动游戏。
 
 ## 关于这座岛
 
