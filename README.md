@@ -2,11 +2,11 @@
 <p align="center">电影里没来得及走的那条路，这次可以自己选了。</p>
 
 <p align="center">
-  <strong><a href="https://github.com/pizza-stone/laputa/releases/download/R55/Laputa-Cloud-Gardens-R55-Win64.zip">↓ 免费下载 Windows 试玩版 · 1.97 GB</a></strong>
+  <strong><a href="https://github.com/HoloAether/laputa/releases/download/R55/Laputa-Cloud-Gardens-R55-Win64.zip">↓ 免费下载 Windows 试玩版 · 1.97 GB</a></strong>
   &nbsp; · &nbsp;
   <a href="#第一次登岛">启动与操作</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/pizza-stone/laputa/releases/tag/R55">版本说明与校验</a>
+  <a href="https://github.com/HoloAether/laputa/releases/tag/R55">版本说明与校验</a>
 </p>
 
 ![从云海上空斜俯瞰拉普达，红顶塔群和环形台地依偎在树冠下](images/sky-garden.jpg)
@@ -53,7 +53,7 @@
 
 ## 第一次登岛
 
-1. 在支持 DirectX 12 的 **64 位 Windows 电脑**上，[下载试玩版 ZIP](https://github.com/pizza-stone/laputa/releases/download/R55/Laputa-Cloud-Gardens-R55-Win64.zip)。下载和解压时建议预留 5 GB 空间。
+1. 在支持 DirectX 12 的 **64 位 Windows 电脑**上，[下载试玩版 ZIP](https://github.com/HoloAether/laputa/releases/download/R55/Laputa-Cloud-Gardens-R55-Win64.zip)。下载和解压时建议预留 5 GB 空间。
 2. 将 ZIP **完整解压**，打开解压后的文件夹，双击 **`LaputaModel.exe`**。请保留旁边的 `Engine` 和 `LaputaModel` 文件夹。无需安装虚幻引擎。
 3. 进入庭园后，按住 **F1** 查看操作。迷路或卡住时，按 **Home** 回到安全位置。
 
